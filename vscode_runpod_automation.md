@@ -695,7 +695,7 @@ Why:
 
 10. **The web terminal is only a fallback.**  
     With auto-start working, you normally never need to open RunPod Web Terminal again.
-
+`pkill -f "isaacsim.exp.full.streaming"`
 `tmux new -s stream '/workspace/start_stream.sh; bash'`
 
 ---
